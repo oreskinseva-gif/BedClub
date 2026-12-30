@@ -1,0 +1,17 @@
+[
+  {
+    "modid": "bedclub",
+    "name": "BedClub",
+    "description": "BedClub - a lightweight Minecraft 1.8.9 Forge client with real Liquid Glass: backdrop blur + refraction shader ported from Jacquesqwq/LiquidGlassShader (MIT), quad-built continuous white rims, chromatic dispersion, fresnel rim and edge glow in the clear neutral menu (white text, tall columns with spare room) and in a CrossSine-style Interface HUD (Dynamic Island, ArrayList, glass hotbar health/hunger/armor bars, target HUD, ice-blue accent kept), with spring-driven animations everywhere. Modules: AutoClicker Left, AutoClicker Right, ESP, BedESP, Interface, TNT Timer; autosaving configs; CrossSine fonts (Urbanist + SF). Keeps the vanilla Minecraft main menu.",
+    "version": "${version}",
+    "mcversion": "${mcversion}",
+    "url": "",
+    "updateUrl": "",
+    "authorList": ["BedClub"],
+    "credits": "BedClub team. AutoClicker/ESP/BedESP logic, HUD layout and SF + Urbanist fonts from CrossSine (GPLv3, shxp3/CrossSine). Liquid Glass shader/FBO implementation ported from Jacquesqwq/LiquidGlassShader (MIT, Copyright (c) 2026 Jack) - see THIRD_PARTY_NOTICES.md.",
+    "logoFile": "",
+    "screenshots": [],
+    "parent": "",
+    "useDependencyInformation": false
+  }
+]
